@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34">
-  <title>LinkedIn</title>
-  <rect x=".5" y=".5" width="103" height="33" rx="7" fill="#93032E" stroke="#C30F45"/>
-  <text x="50%" y="22" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">LinkedIn</text>
+  <title>LinkedIn</title><style>@media (prefers-color-scheme: dark){[fill="#fafafa"]{fill:#171717}[stroke="#d4d4d4"]{stroke:#404040}[fill="#202020"]{fill:#f2f2f2}}</style>
+  <rect x=".5" y=".5" width="103" height="33" rx="7" fill="#fafafa" stroke="#d4d4d4"/>
+  <text x="50%" y="22" text-anchor="middle" fill="#202020" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">LinkedIn</text>
 </svg>
