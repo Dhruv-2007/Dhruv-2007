@@ -15,6 +15,7 @@
 <tr>
 <td width="100%" colspan="2" valign="top">
 <h3><a href="https://github.com/Dhruv-2007/Hanze">Smart Report Studio</a></h3>
+<p><img src="assets/smart-report-studio.png" width="100%" alt="Smart Report Studio showing river readings, a depth chart for three stations and the graph editor."></p>
 <p>Turn JSON files into editable reports, trace each figure back to its source and export the result as a PDF. The app runs locally.</p>
 <p><code>Java 21</code> <code>Spring Boot</code> <code>Angular</code></p>
 </td>
