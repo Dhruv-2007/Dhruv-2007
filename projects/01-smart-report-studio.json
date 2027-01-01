@@ -1,0 +1,11 @@
+{
+  "title": "Smart Report Studio",
+  "url": "https://github.com/Dhruv-2007/Hanze",
+  "image": "assets/smart-report-studio.png",
+  "description": "Turn JSON files into editable reports, trace each figure back to its source and export the result as a PDF. The app runs locally.",
+  "tools": [
+    "Java 21",
+    "Spring Boot",
+    "Angular"
+  ]
+}
